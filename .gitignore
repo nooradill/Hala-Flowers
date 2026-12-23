@@ -1,0 +1,14 @@
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+.vscode/
+*.iml
+.gradle/
+android/local.properties
+android/key.properties
+*.jks
+*.keystore
+.env
+GeneratedPluginRegistrant.java
